@@ -14,6 +14,10 @@ store = {
     },
     // Notice singleSpot has more data that the allSpots slice. Review your API Docs for more information.
     singleSpot: {
+      allReviews: {
+        [reviewId]: {
+          reviewData,
+         },
       spotData,
       SpotImages: [imagesData],
       Owner: {
