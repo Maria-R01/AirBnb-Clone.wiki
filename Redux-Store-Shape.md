@@ -14,10 +14,6 @@ store = {
     },
     // Notice singleSpot has more data that the allSpots slice. Review your API Docs for more information.
     singleSpot: {
-      allReviews: {
-        [reviewId]: {
-          reviewData,
-         },
       spotData,
       SpotImages: [imagesData],
       Owner: {
@@ -28,6 +24,10 @@ store = {
   // Again the idea here is two have separate slices for the different data responses you receive from your routes.
   // For example, you could use each of these slices specifically for the component you are dealing with on the frontend.
   reviews: {
+    allReviews: {
+      [reviewId]: {
+        reviewData,
+        },
     // When on a single spot, use the spot slice.
     spot: {
       [reviewId]: {
